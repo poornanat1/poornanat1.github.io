@@ -16,6 +16,10 @@
       ],
       "links": [
         {
+          "label": "Live site",
+          "url": "https://carenav-frontend-production.up.railway.app/"
+        },
+        {
           "label": "View repository",
           "url": "https://github.com/poornanat1/carenav"
         }
@@ -40,13 +44,12 @@
         {
           "label": "Live site",
           "url": "https://auditionwithme.com"
-        },
-        {
-          "label": "GitHub",
-          "url": "https://github.com/cranberrymuffin/auditionwithme"
         }
       ],
-      "image": "assets/project-2.png"
+      "image": "assets/project-2.png?v=2",
+      "imageAlt": "Audition With Me landing page for an AI rehearsal partner for actors",
+      "imageWidth": 3024,
+      "imageHeight": 1898
     },
     {
       "title": "Podfind",
