@@ -1,6 +1,35 @@
 {
   "projects": [
     {
+      "title": "Patent Reasoning",
+      "category": "Applied research",
+      "status": "",
+      "tags": [
+        "Fine-tuning",
+        "Prompt optimization",
+        "Citation verification",
+        "Evaluation"
+      ],
+      "description": [
+        "Built a research project testing whether a small open model can examine a patent claim the way an examiner does: decide whether earlier documents already describe the invention, and cite the passages that support the decision. The dataset draws on 10,588 US Patent Office first office actions, yielding 28,348 claims paired with the examiner\u2019s decision and cited passages.",
+        "Compared six versions of Qwen3-8B on 2,821 held-out claims: fixed prompts, a prompt-optimized pipeline using DSPy with GEPA, and adapters fine-tuned with QLoRA and DPO. Every citation is checked against the model\u2019s input. Fine-tuning raised agreement with the examiner from 39% to 56% of claims, while prompt optimization gave small, unreliable gains and added nothing on top of a fine-tuned model."
+      ],
+      "links": [
+        {
+          "label": "Live site",
+          "url": "https://demo-production-bd5feb9d.up.railway.app"
+        },
+        {
+          "label": "View repository",
+          "url": "https://github.com/poornanat1/patent-reasoning"
+        }
+      ],
+      "image": "assets/project-4.png",
+      "imageAlt": "Patent Reasoning research project page asking whether a small AI model can examine a patent claim",
+      "imageWidth": 3024,
+      "imageHeight": 1628
+    },
+    {
       "title": "Healthcare Navigator",
       "category": "Applied AI",
       "status": "",
@@ -24,7 +53,8 @@
           "url": "https://github.com/poornanat1/carenav"
         }
       ],
-      "image": "assets/project-1.png"
+      "image": "assets/project-1.png",
+      "imageAlt": "CareNav synthetic demo with cited answers and source evidence"
     },
     {
       "title": "Audition With Me",
